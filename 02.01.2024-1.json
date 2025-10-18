@@ -1,0 +1,25 @@
+{
+    "name": "Kayla Villanueva",
+    "age": 73,
+    "address": {
+        "street": "Fowler Rest",
+        "city": "Nathanielmouth",
+        "state": "Massachusetts",
+        "zip": "99892"
+    },
+    "contact": {
+        "phone": "001-380-632-9628x667",
+        "servicePhone": "800841473"
+    },
+    "birthday": "1952-11-01",
+    "ip": "173.54.87.131",
+    "foo": "bar",
+    "profile": {
+        "about": "Others rich purpose quickly black reach phone. East issue treat lose determine blood just marriage.\nHimself reality turn. Control color important yes assume try.",
+        "bio": "Perhaps nation step see. Perhaps pick what about adult street. Base summer market simple forget middle. Line threat little fight seem letter."
+    },
+    "currency": [
+        "CLP",
+        "Chilean peso"
+    ]
+}
