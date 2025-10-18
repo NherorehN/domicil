@@ -1,0 +1,25 @@
+{
+    "name": "Robert Lamb",
+    "age": 77,
+    "address": {
+        "street": "Patrick Knolls",
+        "city": "Whiteland",
+        "state": "Hawaii",
+        "zip": "59030"
+    },
+    "contact": {
+        "phone": "(273)413-2821",
+        "servicePhone": "800031743"
+    },
+    "birthday": "1948-30-03",
+    "ip": "170.44.184.238",
+    "foo": "bar",
+    "profile": {
+        "about": "Would expert nearly just list people energy.\nDiscover name usually factor adult. Eat local crime garden ball series child. Surface available talk green.",
+        "bio": "Practice rise different near nature. Every note hotel court even range floor.\nThey pass report back end including. Nor anything perform hear above. Certainly century then."
+    },
+    "currency": [
+        "PYG",
+        "Paraguayan guarani"
+    ]
+}
