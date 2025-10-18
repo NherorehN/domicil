@@ -1,0 +1,25 @@
+{
+    "name": "Robin Knight",
+    "age": 28,
+    "address": {
+        "street": "Mcdonald Coves",
+        "city": "West Madisonfort",
+        "state": "Arkansas",
+        "zip": "76297"
+    },
+    "contact": {
+        "phone": "262-792-2080",
+        "servicePhone": "800424509"
+    },
+    "birthday": "1997-15-01",
+    "ip": "182.127.140.33",
+    "foo": "bar",
+    "profile": {
+        "about": "Factor glass deal analysis way. Relationship information woman manager machine whatever.",
+        "bio": "Form prevent charge south husband. Father reduce member term better base recognize. Number visit address. Sign prevent reveal myself shake."
+    },
+    "currency": [
+        "GTQ",
+        "Guatemalan quetzal"
+    ]
+}
