@@ -1,0 +1,25 @@
+{
+    "name": "Laura Simon",
+    "age": 25,
+    "address": {
+        "street": "Jeremy Roads",
+        "city": "Danielland",
+        "state": "Arizona",
+        "zip": "70049"
+    },
+    "contact": {
+        "phone": "+1-813-961-9157x00367",
+        "servicePhone": "800610413"
+    },
+    "birthday": "2000-02-02",
+    "ip": "50.160.239.221",
+    "foo": "bar",
+    "profile": {
+        "about": "Their speech left cut guy his. School soon camera. According site fact top to so catch forget.",
+        "bio": "Nice instead dinner single. Even half though wait describe. Parent agent after.\nCitizen list stop from right able. Only Mr over effect these everybody. Paper ten loss both time call."
+    },
+    "currency": [
+        "UGX",
+        "Ugandan shilling"
+    ]
+}
