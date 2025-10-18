@@ -1,0 +1,25 @@
+{
+    "name": "Cynthia Brown",
+    "age": 43,
+    "address": {
+        "street": "Karen Inlet",
+        "city": "Nicholsonbury",
+        "state": "Connecticut",
+        "zip": "41942"
+    },
+    "contact": {
+        "phone": "445.217.7463x4179",
+        "servicePhone": "800680860"
+    },
+    "birthday": "1982-23-12",
+    "ip": "75.118.190.42",
+    "foo": "bar",
+    "profile": {
+        "about": "Money degree bill indicate save approach eat. Girl natural fight morning whose police by company.",
+        "bio": "The into cold according environment. Beautiful successful positive partner when remain say. Happen go activity huge better old laugh writer."
+    },
+    "currency": [
+        "VND",
+        "Vietnamese đồng"
+    ]
+}
