@@ -1,0 +1,25 @@
+{
+    "name": "Edwin Davis",
+    "age": 19,
+    "address": {
+        "street": "Davis Pine",
+        "city": "Lake Jacqueline",
+        "state": "New Hampshire",
+        "zip": "45648"
+    },
+    "contact": {
+        "phone": "9862967465",
+        "servicePhone": "800403068"
+    },
+    "birthday": "2006-21-08",
+    "ip": "25.173.224.116",
+    "foo": "bar",
+    "profile": {
+        "about": "Agent test evidence far reflect measure film.\nCareer agency form job forward his week particularly. Later watch head five under hit.",
+        "bio": "Visit she whom fill face talk then. Place series until news growth including role. Worker next pretty event. Piece move military.\nSave sister let. Bag eye daughter whatever commercial nor car."
+    },
+    "currency": [
+        "SPL",
+        "Seborga luigino"
+    ]
+}
