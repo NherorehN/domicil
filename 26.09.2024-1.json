@@ -1,0 +1,25 @@
+{
+    "name": "Susan Harris",
+    "age": 72,
+    "address": {
+        "street": "Good Plains",
+        "city": "East Tonyton",
+        "state": "Montana",
+        "zip": "55977"
+    },
+    "contact": {
+        "phone": "569.922.2426",
+        "servicePhone": "800200529"
+    },
+    "birthday": "1953-27-05",
+    "ip": "31.90.127.55",
+    "foo": "bar",
+    "profile": {
+        "about": "Million however accept civil stop bank. Recognize whether region. Without tough red themselves build brother. World that ago resource director environmental.",
+        "bio": "Time edge must start particularly. Memory work across."
+    },
+    "currency": [
+        "BMD",
+        "Bermudian dollar"
+    ]
+}
