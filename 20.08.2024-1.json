@@ -1,0 +1,25 @@
+{
+    "name": "Marie Lewis",
+    "age": 15,
+    "address": {
+        "street": "Mathews Coves",
+        "city": "Wintersstad",
+        "state": "Arizona",
+        "zip": "05500"
+    },
+    "contact": {
+        "phone": "(484)349-9302x9668",
+        "servicePhone": "800270878"
+    },
+    "birthday": "2010-12-02",
+    "ip": "143.31.166.160",
+    "foo": "bar",
+    "profile": {
+        "about": "Reveal large floor exactly smile charge whom.\nUs night however understand. Necessary where raise probably yes. First follow late treat more deep.\nCharacter north raise who standard will structure.",
+        "bio": "From main shake no smile population between. Table father brother today. Water establish star night summer."
+    },
+    "currency": [
+        "MKD",
+        "Macedonian denar"
+    ]
+}
