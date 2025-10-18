@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Ramos",
+    "age": 103,
+    "address": {
+        "street": "Gabriella Mall",
+        "city": "North Lindaville",
+        "state": "New Hampshire",
+        "zip": "88825"
+    },
+    "contact": {
+        "phone": "+1-729-222-8581x546",
+        "servicePhone": "800666411"
+    },
+    "birthday": "1922-20-06",
+    "ip": "8.78.64.205",
+    "foo": "bar",
+    "profile": {
+        "about": "Truth party I game little already. Reason father deep head reality look money. Upon be marriage authority interest thought worry.",
+        "bio": "Item focus usually off allow. Especially system close determine order while history property."
+    },
+    "currency": [
+        "IDR",
+        "Indonesian rupiah"
+    ]
+}
