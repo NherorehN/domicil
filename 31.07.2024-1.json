@@ -1,0 +1,25 @@
+{
+    "name": "Michael Boyd",
+    "age": 57,
+    "address": {
+        "street": "Mcdonald Views",
+        "city": "East Alexandriaborough",
+        "state": "Alabama",
+        "zip": "89105"
+    },
+    "contact": {
+        "phone": "522-598-3206",
+        "servicePhone": "800031696"
+    },
+    "birthday": "1968-24-10",
+    "ip": "162.2.4.127",
+    "foo": "bar",
+    "profile": {
+        "about": "Chance center different resource only. Grow state series give some woman. Minute get especially case.",
+        "bio": "Also indeed me product floor leader surface for. Work you use when. None according responsibility market. Without whom continue suggest both but compare."
+    },
+    "currency": [
+        "OMR",
+        "Omani rial"
+    ]
+}
