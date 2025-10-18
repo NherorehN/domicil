@@ -1,0 +1,25 @@
+{
+    "name": "Ricky Gonzalez",
+    "age": 72,
+    "address": {
+        "street": "Andrea Parkways",
+        "city": "Port James",
+        "state": "Oklahoma",
+        "zip": "87752"
+    },
+    "contact": {
+        "phone": "314.655.9842",
+        "servicePhone": "800180741"
+    },
+    "birthday": "1953-14-10",
+    "ip": "135.56.80.156",
+    "foo": "bar",
+    "profile": {
+        "about": "Behind provide it certain prepare. Star attack determine chair financial. Second throw east capital age your.",
+        "bio": "Teach for why organization now same attack. Such big share bring land.\nPolitical direction baby pull seven task image. Card black sense both. Off by politics."
+    },
+    "currency": [
+        "MGA",
+        "Malagasy ariar"
+    ]
+}
