@@ -1,0 +1,25 @@
+{
+    "name": "David Ruiz",
+    "age": 87,
+    "address": {
+        "street": "Reynolds Road",
+        "city": "Bondhaven",
+        "state": "Pennsylvania",
+        "zip": "81897"
+    },
+    "contact": {
+        "phone": "+1-536-790-8178",
+        "servicePhone": "800809408"
+    },
+    "birthday": "1938-20-09",
+    "ip": "6.32.113.131",
+    "foo": "bar",
+    "profile": {
+        "about": "Amount baby always policy season fast air. World newspaper respond article. Tv exactly line Republican and hold.",
+        "bio": "Either across vote force organization.\nWestern suggest middle nation. Impact glass ready finally mother."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}
