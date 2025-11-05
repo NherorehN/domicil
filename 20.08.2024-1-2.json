@@ -1,0 +1,25 @@
+{
+    "name": "Ryan Scott",
+    "age": 56,
+    "address": {
+        "street": "Jonathan Row",
+        "city": "East Shane",
+        "state": "Oklahoma",
+        "zip": "68260"
+    },
+    "contact": {
+        "phone": "417-463-7250x4068",
+        "servicePhone": "800289134"
+    },
+    "birthday": "1969-19-11",
+    "ip": "187.21.102.191",
+    "foo": "bar",
+    "profile": {
+        "about": "Hundred lay executive economy than draw music. Crime world continue Mr ahead civil much talk. Argue should every nothing produce million kid.",
+        "bio": "Manager remain painting begin pretty return leg. Lay small training middle so physical."
+    },
+    "currency": [
+        "FJD",
+        "Fijian dollar"
+    ]
+}
