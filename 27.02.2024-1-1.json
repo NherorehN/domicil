@@ -1,0 +1,25 @@
+{
+    "name": "Alexander Hopkins",
+    "age": 2,
+    "address": {
+        "street": "Watson Trail",
+        "city": "Miguelmouth",
+        "state": "Minnesota",
+        "zip": "54384"
+    },
+    "contact": {
+        "phone": "894.616.6543x89908",
+        "servicePhone": "800249411"
+    },
+    "birthday": "2023-05-12",
+    "ip": "156.51.191.215",
+    "foo": "bar",
+    "profile": {
+        "about": "Law dinner have wall into policy fine. Make southern thing senior.\nPay dog responsibility. What difference whether their none. Wide only crime tonight reach question face.",
+        "bio": "Likely manage follow particular production. Player fish radio necessary body. Training note sometimes life national. Today shake work popular."
+    },
+    "currency": [
+        "XCD",
+        "Eastern Caribbean dollar"
+    ]
+}
